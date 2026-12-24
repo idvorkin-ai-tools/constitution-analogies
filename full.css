@@ -2,7 +2,8 @@
 .switch { display: flex; gap: 0.2rem 1.1rem; flex-wrap: wrap; }
 .switch a { white-space: nowrap; }
 .switch [aria-current] { font-weight: 800; text-decoration-thickness: 3px; }
-.jump { position: sticky; top: 0; z-index: 20; display: flex; gap: 0.2rem 1.6rem; overflow-x: auto; padding: 0.7rem var(--edge); background: var(--paper); color: var(--ink); border-bottom: 2px solid var(--ink); font-size: var(--text-sm); }
+/* the solid right end is where the comment buttons sit */
+.jump { position: sticky; top: 0; z-index: 20; display: flex; gap: 0.2rem 1.6rem; overflow-x: auto; padding: 0.7rem 1rem 0.7rem var(--edge); background: var(--paper); color: var(--ink); border-right: 5.5rem solid var(--paper); box-shadow: 0 2px var(--ink); font-size: var(--text-sm); }
 .jump a { white-space: nowrap; padding: 0.2rem 0; }
 .sec { padding: clamp(3.8rem, 7.5vw, 7rem) var(--edge); scroll-margin-top: 2.6rem; background: var(--paper); color: var(--ink); }
 .sec.tint { background: var(--tint); }

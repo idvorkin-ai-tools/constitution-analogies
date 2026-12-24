@@ -21,7 +21,9 @@ q { font-family: var(--serif), Georgia, serif; font-weight: 500; quotes: "“" "
 .skip { position: absolute; left: var(--edge); top: -6rem; z-index: 30; background: var(--dark); color: #fff; padding: 0.6rem 1rem; }
 .skip:focus { top: 0.5rem; }
 
-.bar { position: relative; z-index: 5; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 0.95rem var(--edge); }
+.bar { position: relative; z-index: 5; display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: 0.95rem max(var(--edge), 6rem) 0.95rem var(--edge); }
+/* The search and comment buttons (annotate.js) live in the bar's empty right end */
+#blog-annot-bar { top: 0.7rem !important; right: 0.9rem !important; }
 .brand { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; white-space: nowrap; }
 .bar a { font-size: var(--text-sm); padding: 0.25rem 0; white-space: nowrap; }
 
@@ -62,6 +64,7 @@ footer { background: var(--dark); color: #fff; padding: 2.5rem var(--edge) 3rem;
 footer p { max-width: 80ch; } footer p + p { margin-top: 0.8rem; }
 
 @media (max-width: 760px) {
+  .bar { padding-right: var(--edge); }
   .brand { font-size: 1.1rem; }
   .steps { display: block; }
   .steps section + section { margin-top: 2.5rem; }

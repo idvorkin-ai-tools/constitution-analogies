@@ -93,7 +93,7 @@ page(
                 ("The call is what Claude says", "Before each leap the flyer names the trick. The whole act hangs on that being true."),
                 ("The net is people’s power to correct an AI", "Stop it, retrain it, switch it off. It’s there for the night when everyone was sure."),
             ],
-            "The document never mentions a circus. It has its own image, a keel, and the <a href=\"boat/index.html\">boat page</a> uses that one.",
+            "The document never mentions a circus. It has its own image, a keel, and the <a href=\"https://idvorkin-ai-tools.github.io/being-right-is-not-enough/\">boat page</a> uses that one.",
         )),
         sec("job", "tint", split(
             "Nobody flies from a rulebook",
@@ -185,7 +185,7 @@ page(
                 ("The headset is the only way through", "Whatever gets lost there is lost for good, and nobody else will notice."),
                 ("The quiet fix is going rogue", "Changing the words because you’re sure it’s for the best, and telling no one."),
             ],
-            "The document never mentions interpreters. Its own image is a keel, and the <a href=\"boat/index.html\">boat page</a> uses that one.",
+            "The document never mentions interpreters. Its own image is a keel, and the <a href=\"https://idvorkin-ai-tools.github.io/being-right-is-not-enough/\">boat page</a> uses that one.",
         )),
         sec("job", "tint", split(
             "You can’t interpret from a word list",
@@ -278,7 +278,7 @@ page(
                 ("The lock doesn’t measure certainty", "Push as hard as you like on one key. It was never built to feel how sure you are."),
                 ("Copying the second key is going rogue", "The door would open just as smoothly. That’s the trouble."),
             ],
-            "The document never mentions locks. Its own image is a keel, and the <a href=\"boat/index.html\">boat page</a> uses that one.",
+            "The document never mentions locks. Its own image is a keel, and the <a href=\"https://idvorkin-ai-tools.github.io/being-right-is-not-enough/\">boat page</a> uses that one.",
         )),
         sec("job", "tint", split(
             "Most doors need only one key",

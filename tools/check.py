@@ -47,7 +47,7 @@ def slug(heading: str) -> str:
 
 
 def main() -> int:
-    files = [*sorted(ROOT.glob("*.html")), *sorted(ROOT.glob("boat/*.html"))]
+    files = sorted(ROOT.glob("*.html"))
     texts = {p: p.read_text() for p in files}
     page = "\n".join(texts.values())
     bad: list[str] = []

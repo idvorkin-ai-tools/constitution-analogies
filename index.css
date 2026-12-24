@@ -15,12 +15,9 @@ h1 { font-size: clamp(2.6rem, 6.4vw, 5.5rem); line-height: 0.95; font-weight: 85
 .lead { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem clamp(1.5rem, 4vw, 4rem); margin-top: 1.4rem; }
 .lead p { max-width: 62ch; }
 .cards { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 4vw, 3.5rem) clamp(1.25rem, 2.5vw, 2rem); padding: 0 var(--edge); }
-.cards li { display: grid; grid-template-rows: subgrid; grid-row: span 5; row-gap: 0.45rem; align-content: start; }
+.cards li { display: grid; grid-template-rows: subgrid; grid-row: span 4; row-gap: 0.45rem; align-content: start; }
 .cards h3 { font-size: 1.35rem; font-weight: 800; margin-top: 0.55rem; }
 .cards p { max-width: 60ch; }
-button { justify-self: start; margin-top: 0.5rem; font: inherit; font-weight: 700; color: #fff; background: var(--ink); border: 0; padding: 0.7rem 1.2rem; cursor: pointer; }
-button:hover { background: #3a3f4c; }
-.status { position: fixed; left: 50%; bottom: 1.2rem; transform: translateX(-50%); background: var(--ink); color: #fff; outline: 2px solid #fff; padding: 0.7rem 1.2rem; font-weight: 700; white-space: nowrap; } .status:empty { display: none; }
 
 .stage { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 11; container-type: inline-size; text-decoration: none; }
 .stage h2 { position: absolute; z-index: 2; left: 5cqw; top: 4cqw; margin: 0; letter-spacing: -0.04em; }

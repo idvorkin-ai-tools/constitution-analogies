@@ -9,7 +9,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 DOC = "https://www.anthropic.com/constitution#"
 MAP = "https://idvorkin-ai-tools.github.io/claude-constitution-field-map/"
-PAGES = [("boat/index.html", "Boat"), ("trapeze.html", "Circus"), ("interpreter.html", "Interpreter"), ("keys.html", "Two keys")]
+BOAT = "https://idvorkin-ai-tools.github.io/being-right-is-not-enough/"
+SITE = "https://idvorkin-ai-tools.github.io/constitution-analogies/"
+PAGES = [(BOAT, "Boat"), ("trapeze.html", "Circus"), ("interpreter.html", "Interpreter"), ("keys.html", "Two keys")]
 
 
 def q(section: str, words: str) -> str:
@@ -194,13 +196,22 @@ def page(name: str, title: str, what: str, hero: str, nav: list[tuple[str, str]]
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}: Claude’s constitution, explained</title>
 <meta name="description" content="{what}">
-<meta name="robots" content="noindex">
+<link rel="canonical" href="{SITE}{here}">
+<meta property="og:type" content="article">
+<meta property="og:title" content="{title}: Claude’s constitution, explained">
+<meta property="og:description" content="{what}">
+<meta property="og:url" content="{SITE}{here}">
+<meta property="og:image" content="{SITE}visuals/share-{name}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="full.css">
 <link rel="stylesheet" href="{name}.css">
 <script type="module" src="{name}.js"></script>
 <script type="module" src="full.js"></script>
+<script src="https://idvorkin-ai-tools.github.io/assets/annotate.js" defer></script>
 </head>
 <body class="{name}">
 <a class="skip" href="#what">Skip to the text</a>
