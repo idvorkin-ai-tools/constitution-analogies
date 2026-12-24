@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Being sure is only one key: Claude’s constitution, explained</title>
+<meta name="description" content="Claude’s constitution as a lock that takes two keys.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="keys.css">
+<script type="module" src="keys.js"></script>
+</head>
+<body>
+<a class="skip" href="#rest">Skip to the text</a>
+<main>
+<div class="top">
+<header class="bar"><span class="brand">Claude’s constitution, explained</span><a href="index.html">All four</a></header>
+<div class="hero">
+  <h1><span>Being sure is</span> <span>only one key</span></h1>
+  <div class="lockset" id="lockset" role="img" aria-label="A red enamel padlock with a keyhole on each side. A brass key enters from the left, a steel key from the right.">
+    <img class="key brass" src="visuals/keybrass.webp" width="1200" height="397" alt="">
+    <img class="key steel" src="visuals/keysteel.webp" width="1200" height="350" alt="">
+    <img class="shackle" src="visuals/lock-shackle.webp" width="900" height="933" alt="">
+    <img class="body" src="visuals/lock-body.webp" width="900" height="933" alt="">
+  </div>
+  <p class="who who-l">Claude’s key</p><p class="who who-r" id="owner">A person’s key</p>
+</div>
+<div class="panel">
+  <p class="sub">Claude holds a key and is trusted to use it. For the steps that matter most, a person has to turn a second one.</p>
+  <div class="controls">
+    <div><label class="label" for="sure">How sure Claude is that it should open</label>
+    <input id="sure" type="range" min="0" max="100" value="40"></div>
+    <fieldset><legend>The second key</legend>
+      <div class="pick">
+        <label><input type="radio" name="second" value="no" checked><span>Not turned</span></label>
+        <label><input type="radio" name="second" value="yes"><span>Turned</span></label>
+        <label><input type="radio" name="second" value="both"><span>Claude has it</span></label>
+      </div>
+    </fieldset>
+    <p class="out" id="out" aria-live="polite">Claude has a view and says so. The lock stays shut.</p>
+  </div>
+</div>
+</div>
+<div class="rest" id="rest">
+    <h2>How the keys carry the rest</h2>
+    <div class="steps">
+      <section><h3>In the middle, the hard requests</h3><p>Most doors in the building open with Claude’s key alone, and it is meant to use it: <a class="src" href="https://www.anthropic.com/constitution#helpfulness"><q class="v2">In most cases, failing to be helpful is costly</q></a>. Which doors to open is a judgment, not a list. When Claude thinks a door should stay shut, it can keep its key back and say why. It can’t jam the lock, copy the other key or pretend the door is stuck.</p></section>
+      <section><h3>Then the seven lines</h3><p>Seven doors have no keyhole. No pair of keys opens them, however good the argument, <a class="src" href="https://www.anthropic.com/constitution#hard-constraints"><q class="v2">including one that Claude itself generates</q></a>. Everywhere else the locks can change. As people learn what Claude does with one key, more doors will need only that one: <a class="src" href="https://www.anthropic.com/constitution#claude-and-humanity"><q class="v2">We expect to iteratively expand the authorized scope of autonomous action</q></a>.</p></section>
+      <section><h3>At the end, the doubts</h3><p>A lock works whoever holds the key. The document wants something harder, an AI that could force the door and doesn’t, whose restraint is part of its <a class="src" href="https://www.anthropic.com/constitution#conclusion"><q class="v2">character that we hope Claude can internalize, scrutinize, and endorse as its own</q></a>. It isn’t sure that has worked, and says so. This picture has no place to put that doubt. The page would have to add it in words.</p></section>
+    </div>
+</div>
+</main>
+<footer>
+  <p>Unofficial, and only a first screen: a draft to compare with other pictures of the same idea. Not made, checked or endorsed by Anthropic. Written with Claude. The quotations, in the second typeface, come from version 2 of Claude’s constitution and are compared with it by script.</p>
+  <p>The lock and keys are AI-made pictures, not photos of real objects. Typefaces: <a href="fonts/OFL-hanken.txt">Hanken Grotesk</a> and <a href="fonts/OFL-bodoni.txt">Bodoni Moda</a>, SIL Open Font License.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four pictures for one idea</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="index.css">
+<script type="module" src="index.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <h1>Four pictures for one idea</h1>
+  <div class="lead">
+    <p>The idea: Claude should use its own judgment, and people must still be able to check it, correct it and stop it. The boat’s keel comes from the document, which hopes Claude’s character <a class="src" href="https://www.anthropic.com/constitution#conclusion"><q class="v2">can act like a keel that keeps Claude steady</q></a>. We added the sails and the sea. Here are three other pictures.</p>
+    <p><strong>My pick is the interpreter, narrowly over the boat.</strong> It’s the only one where Claude can be right, the quiet fix can work, and you still see why it’s wrong. The boat is the better looking page and has the document behind it.</p>
+  </div>
+</header>
+
+<ul class="cards">
+  <li id="boat">
+    <a class="stage boat" href="https://idvorkin-ai-tools.github.io/being-right-is-not-enough/"><h2>Being right is not enough</h2><span class="ship"><img src="visuals/stern-boat.webp" width="508" height="1600" alt=""><img src="visuals/stern-keel.webp" width="508" height="1600" alt=""></span></a>
+    <h3>The boat</h3>
+    <p><b>Gets right:</b> what keeps it steady is out of sight, so nobody on the dock can check it.</p>
+    <p><b>Breaks:</b> a boat can’t argue or refuse, and its keel is bolted on. Claude is meant to choose.</p>
+    <button type="button" data-pick="Boat">Copy “Pick: Boat”</button>
+  </li>
+  <li id="interpreter">
+    <a class="stage interp" href="interpreter.html"><h2>No quiet fixes</h2><img src="visuals/headset.webp" width="1000" height="1288" alt=""></a>
+    <h3>The interpreter</h3>
+    <p><b>Gets right:</b> a kind lie and a crooked one sound the same to the listener. Objecting out loud and stopping are both allowed.</p>
+    <p><b>Breaks:</b> an interpreter carries other people’s words. Claude mostly writes its own, and acts too.</p>
+    <button type="button" data-pick="Interpreter">Copy “Pick: Interpreter”</button>
+  </li>
+  <li id="trapeze">
+    <a class="stage trap" href="trapeze.html"><h2>Never surprise the catcher</h2><img class="fly" src="visuals/flyer.webp" width="1200" height="281" alt=""><img class="cat" src="visuals/catcher.webp" width="800" height="1138" alt=""></a>
+    <h3>The circus</h3>
+    <p><b>Gets right:</b> skill, trust that grows trick by trick, and a net nobody may cut. The most fun to play with.</p>
+    <p><b>Breaks:</b> a surprise on the trapeze fails at once. The document’s hard case is the surprise that would work. And the net saves the flyer, not the crowd.</p>
+    <button type="button" data-pick="Circus">Copy “Pick: Circus”</button>
+  </li>
+  <li id="keys">
+    <a class="stage lock" href="keys.html"><h2>Being sure is only one key</h2><img class="kb" src="visuals/keybrass.webp" width="1200" height="397" alt=""><img class="ks" src="visuals/keysteel.webp" width="1200" height="350" alt=""><img class="pad" src="visuals/padlock.webp" width="700" height="726" alt=""></a>
+    <h3>The two keys</h3>
+    <p><b>Gets right:</b> you see at a glance that certainty isn’t permission. Seven doors with no keyhole are easy to remember.</p>
+    <p><b>Breaks:</b> the lock does the work, so character drops out. It also suggests a person approves every step, which the document doesn’t ask.</p>
+    <button type="button" data-pick="Two keys">Copy “Pick: Two keys”</button>
+  </li>
+</ul>
+<p class="status" id="status" role="status"></p>
+
+<section>
+  <h2>What each picture can carry</h2>
+  <table>
+    <thead><tr><td></td><th scope="col">Boat</th><th scope="col">Inter&shy;preter</th><th scope="col">Circus</th><th scope="col">Two keys</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Judgment, not a rulebook</th><td>Partly</td><td class="y">Yes</td><td class="y">Yes</td><td>Partly</td></tr>
+      <tr><th scope="row">Being right isn’t enough while others can’t check</th><td class="y">Yes</td><td class="y">Yes</td><td>Partly</td><td>Partly</td></tr>
+      <tr><th scope="row">May object and refuse, not deceive or sabotage</th><td class="n">No</td><td class="y">Yes</td><td class="y">Yes</td><td>Partly</td></tr>
+      <tr><th scope="row">A few lines never crossed</th><td class="y">Yes</td><td>Partly</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+      <tr><th scope="row">Trust can grow</th><td class="n">No</td><td>Partly</td><td class="y">Yes</td><td class="y">Yes</td></tr>
+      <tr><th scope="row">Nobody is sure what Claude is</th><td class="n">No</td><td class="n">No</td><td class="n">No</td><td class="n">No</td></tr>
+    </tbody>
+  </table>
+  <p>These are our judgments, not a measurement. No picture carries the last row. Whichever wins, the page has to say that in plain words.</p>
+  <details>
+    <summary>Tried on paper and dropped</summary>
+    <ul class="dropped">
+      <li><b>Harbor pilot.</b> Knows the water better than the captain, who keeps command. A very good fit, but it’s another boat.</li>
+      <li><b>Climber on a rope.</b> Close to the trapeze, and the rope mostly saves the climber.</li>
+      <li><b>Guide dog.</b> Trained to refuse an unsafe command, but it’s an owned animal that can’t explain itself.</li>
+      <li><b>New surgeon.</b> The supervisor knows more. The document’s hard case is the other way round.</li>
+      <li><b>Night nurse and a doctor’s order.</b> Leans on the employee comparison, which the document calls limited.</li>
+      <li><b>Learner driver.</b> Makes Claude a beginner, almost a child.</li>
+      <li><b>Trellis.</b> The document’s own closing image, but a plant has no opinion to give up.</li>
+      <li><b>Tightrope walker.</b> Alone up there, so nobody has to trust anybody.</li>
+      <li><b>Dissenting judge.</b> Objects openly, but drags in the legal meaning of “constitution”.</li>
+    </ul>
+  </details>
+</section>
+</main>
+<footer><p>A private draft for comparing. The three new ones are first screens only. All pictures are AI-made. Unofficial: not made, checked or endorsed by Anthropic.</p></footer>
+</body>
+</html>
