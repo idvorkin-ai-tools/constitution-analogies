@@ -39,3 +39,19 @@ h1 { color: var(--ink); clip-path: inset(0 50% 0 0); }
   .pick label:nth-child(n + 3) { border-top: 1px solid #fff; }
   .out { min-height: 7.2em; }
 }
+
+/* the full page */
+:root { --paper: #fff; --tint: #ffe4ee; --loud: #1f33c9; --on-loud: #fff; --dot: #6373e6; --hot: #ffb3cb; }
+.bar { background: linear-gradient(90deg, var(--pink) 50%, var(--blue) 50%); } .bar .switch { color: #fff; }
+.sec.bold { --accent: #ffb3cb; }
+.gauge .mix { position: absolute; inset: 0 0 2.6rem; background: linear-gradient(90deg, var(--blue), var(--blue)); overflow: hidden; }
+.gauge .mix i { position: absolute; inset: 0 auto 0 0; width: calc(50% - var(--t, 0) * 5.4%); background: var(--pink); transition: width 700ms var(--ease); }
+.gauge .l { left: 0; bottom: 0; } .gauge .r { right: 0; bottom: 0; }
+.gauge .c { left: 0; right: 0; bottom: 0; text-align: center; display: none; }
+.gauge:not([data-kind="weigh"]) :is(.l, .r) { display: none; }
+.gauge[data-kind="line"] .line, .gauge[data-kind="rest"] .rest { display: block; padding: 0; background: none; }
+.gauge[data-kind="line"] .mix { background: var(--ink); } .gauge[data-kind="line"] .mix i, .gauge[data-kind="rest"] .mix i { width: 0; }
+.gauge[data-kind="rest"] .mix { background: none; border: 3px dashed var(--ink); }
+.seven li { border-top: 5px solid var(--pink); padding-top: 0.9rem; }
+.card .pic { height: 11rem; }
+@media (max-width: 900px) { .bar { background: var(--pink); } .bar .switch { color: var(--ink); } .bar .switch a { color: inherit; } }

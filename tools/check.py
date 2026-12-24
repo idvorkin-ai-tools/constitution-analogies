@@ -47,7 +47,9 @@ def slug(heading: str) -> str:
 
 
 def main() -> int:
-    page = "\n".join(p.read_text() for p in sorted(ROOT.glob("*.html")))
+    files = [*sorted(ROOT.glob("*.html")), *sorted(ROOT.glob("boat/*.html"))]
+    texts = {p: p.read_text() for p in files}
+    page = "\n".join(texts.values())
     bad: list[str] = []
     md, live = get(RAW), get(LIVE)
     parts = re.split(r"(?m)^#+ +(.+)$", md)
@@ -76,22 +78,24 @@ def main() -> int:
     loose = re.findall(r"“([^”]+)”", strip(re.sub(r"(?s)<q\b.*?</q>", "", page)))
     bad += [f"in quotation marks but unmarked: {x}" for x in loose if len(x.split()) > 3]
 
-    urls = set(re.findall(r'(?:href|src)="([^"]+)"', page))
     checked = 0
-    for u in sorted(urls):
-        if u.startswith("data:"):
-            continue
-        checked += 1
-        if u.startswith("#"):
-            if f'id="{u[1:]}"' not in page:
-                bad.append(f"no section {u}")
-        elif u.startswith("http"):
-            try:
-                get(u)
-            except urllib.error.HTTPError as e:
-                (bad.append if e.code == 404 else print)(f"{e.code} {u}")
-        elif not (ROOT / u).exists():
-            bad.append(f"missing file {u}")
+    seen: set[str] = set()
+    for p, text in texts.items():
+        for u in sorted(set(re.findall(r'(?:href|src)="([^"]+)"', text))):
+            if u.startswith("data:") or (u.startswith("http") and u in seen):
+                continue
+            seen.add(u)
+            checked += 1
+            if u.startswith("#"):
+                if f'id="{u[1:]}"' not in text:
+                    bad.append(f"{p.name}: no section {u}")
+            elif u.startswith("http"):
+                try:
+                    get(u)
+                except urllib.error.HTTPError as e:
+                    (bad.append if e.code == 404 else print)(f"{e.code} {u}")
+            elif not (p.parent / u.split("#")[0]).exists():
+                bad.append(f"{p.name}: missing file {u}")
 
     print(f"checked {len(linked)} constitution quotations, {len(others)} others, {checked} links")
     for b in bad:

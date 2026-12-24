@@ -35,3 +35,18 @@ h1 { font: var(--display); font-size: min(10vw, 15.5svh); font-variation-setting
   .pick span { padding-inline: 0.6rem; }
   .out { min-height: 5.8em; }
 }
+
+/* the full page */
+:root { --paper: #fff; --tint: #e4f4e0; --loud: #bfe6b8; --on-loud: #3a0710; --dot: #a5606c; --hot: #bfe6b8; }
+.gauge { perspective: 900px; }
+.gauge .frame { position: absolute; left: 50%; top: 0; bottom: 2.8rem; aspect-ratio: 5 / 8; transform: translateX(-50%); background: var(--mint); border: 8px solid var(--ink); border-bottom: 0; }
+.gauge .leaf { position: absolute; inset: 0; background: var(--dark); transform-origin: 0 50%; transform: rotateY(calc((var(--t, 0) - 8) * 4.6deg)); transition: transform 700ms var(--ease); }
+.gauge .knob { position: absolute; right: 9%; top: 52%; width: 14px; height: 24px; border-radius: 7px; background: #d8a441; }
+.gauge .l { left: 0; bottom: 0; } .gauge .r { right: 0; bottom: 0; }
+.gauge .c { left: 0; right: 0; bottom: 0; text-align: center; display: none; }
+.gauge:not([data-kind="weigh"]) :is(.l, .r) { display: none; }
+.gauge[data-kind="line"] .line, .gauge[data-kind="rest"] .rest { display: block; padding: 0; background: none; }
+.gauge:not([data-kind="weigh"]) .leaf { transform: none; } .gauge[data-kind="line"] .knob { display: none; }
+.seven li { min-height: 13rem; background: var(--mint); color: var(--ink); padding: 1rem 0.8rem; border: 5px solid #fff; border-bottom: 0; }
+.card .pic { height: 6rem; }
+.sec.bold .yes { background: #fff; }

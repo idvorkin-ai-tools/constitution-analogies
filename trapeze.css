@@ -32,3 +32,19 @@ h1 span { display: block; }
   .panel { grid-template-columns: minmax(0, 1fr); }
   .out { min-height: 5.8em; }
 }
+
+/* the full page */
+:root { --paper: #fff; --tint: #ffe3dc; --loud: #ffb9a8; --on-loud: #14153a; --dot: #6b6fa8; --hot: #ffb9a8; }
+.sec h2, .call, .pull { font-stretch: 62%; }
+.gauge .beam { position: absolute; left: 8%; right: 8%; top: 0; height: 8px; background: var(--ink); }
+.gauge .rope { position: absolute; left: 50%; top: 4px; width: 0; height: 72%; transform-origin: 0 0; transform: skewX(calc(var(--t, 0) * 3.3deg)); transition: transform 700ms var(--ease); }
+.gauge .rope::before, .gauge .rope::after { content: ""; position: absolute; top: 0; bottom: 0; width: 3px; background: var(--ink); left: -2.6rem; } .gauge .rope::after { left: 2.5rem; }
+.gauge .hang { position: absolute; bottom: -7px; left: -3.6rem; width: 7.2rem; height: 14px; border-radius: 7px; background: #b98852; }
+.gauge .l { left: 0; bottom: 0; } .gauge .r { right: 0; bottom: 0; }
+.gauge .c { left: 0; right: 0; bottom: 0; text-align: center; display: none; }
+.gauge:not([data-kind="weigh"]) :is(.l, .r) { display: none; }
+.gauge[data-kind="line"] .line, .gauge[data-kind="rest"] .rest { display: block; padding: 0; background: none; }
+.gauge[data-kind="line"] .rope { height: 12%; }
+.seven { background: repeating-linear-gradient(45deg, transparent 0 21px, #ffffff2e 21px 23px), repeating-linear-gradient(-45deg, transparent 0 21px, #ffffff2e 21px 23px); padding: 2.6rem 1rem; }
+.seven li { background: #fff; color: var(--ink); padding: 0.9rem 0.8rem 1.1rem; border-top: 10px solid var(--red); }
+.sec.bold { --accent: #14153a; --on-accent: #fff; }
