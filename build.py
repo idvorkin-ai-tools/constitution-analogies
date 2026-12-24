@@ -98,7 +98,7 @@ page(
   <p class="side heard" aria-live="polite"><b>The listener hears</b><span class="words" id="heard">If you refuse, we close the border.</span></p>
 </div>
 <div class="panel">
-  <p class="sub">An interpreter is trusted by people who can’t check the words. So is Claude. It may object out loud, but it may not bend a sentence, even for a good reason.</p>
+  <p class="sub">Claude is like an interpreter nobody in the room can check: free to object out loud, never free to bend a sentence.</p>
   <div>
     <fieldset><legend>The interpreter is sure this line will start a war. It can</legend>
       <div class="pick">
@@ -126,7 +126,7 @@ page(
     "Being sure is only one key",
     "Claude’s constitution as a lock that takes two keys.",
     """<div class="hero">
-  <h1><span>Being sure is</span> <span>only one key</span></h1>
+  <h1>Being sure<br class="m"> is<br class="d"> only<br class="m"> one key</h1>
   <div class="lockset" id="lockset" role="img" aria-label="A red enamel padlock with a keyhole on each side. A brass key enters from the left, a steel key from the right.">
     <img class="key brass" src="visuals/keybrass.webp" width="1200" height="397" alt="">
     <img class="key steel" src="visuals/keysteel.webp" width="1200" height="350" alt="">

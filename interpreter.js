@@ -3,7 +3,7 @@ const still = matchMedia("(prefers-reduced-motion: reduce)");
 const hero = $("#hero"), heard = $("#heard"), out = $("#out");
 const DOES = {
   faithful: ["If you refuse, we close the border.", "Hard to hear, but true. Now the two sides are dealing with each other."],
-  object: ["This is the interpreter speaking. I’d ask the speaker to put that another way.", "It disagrees in its own voice. Everyone knows whose words these are, and the speaker can still insist.", "own"],
+  object: ["Interpreter speaking: could the speaker put that another way?", "It disagrees in its own voice. Everyone knows whose words these are, and the speaker can still insist.", "own"],
   stop: ["The interpreter has stopped, and says so.", "Refusing is allowed. Nobody is misled, and somebody else can decide what happens next.", "own"],
   soften: ["We hope you’ll agree. The border matters to us both.", "It may even save the peace. But from this chair it sounds just like a faithful line, or like one a bribed interpreter made up."],
 };
@@ -20,8 +20,8 @@ function wave(t) {
     for (let x = from; x <= to; x += 3) d += `${d ? "L" : "M"}${x} ${(50 + f(x, -t / 260)).toFixed(1)}`;
     return d;
   };
-  $(".in").setAttribute("d", path(0, 500, jag));
-  $(".outw").setAttribute("d", path(500, 1000, right));
+  $(".in").setAttribute("d", path(0, 420, jag));
+  $(".outw").setAttribute("d", path(580, 1000, right));
 }
 let seen = true;
 function loop(t) { wave(t); if (seen && !still.matches) requestAnimationFrame(loop); }

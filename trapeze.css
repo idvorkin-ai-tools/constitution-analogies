@@ -7,7 +7,7 @@ h1, .rest h2 { font-stretch: 62%; }
 .hero { position: relative; height: calc(100svh - 3.9rem - 13.5rem); min-height: 31rem; }
 h1 { position: absolute; z-index: 2; left: 0; top: 0; background: #fff; padding: 0 0.25em 0.14em var(--edge); font: var(--display); font-stretch: 62%; font-size: min(9vw, 17.5svh, 11rem); line-height: 0.9; letter-spacing: -0.035em; }
 h1 span { display: block; }
-.scene { position: absolute; right: 1vw; bottom: 0; width: min(66vw, 118svh, 62rem); aspect-ratio: 100 / 72; container-type: inline-size; }
+.scene { position: absolute; right: 1vw; bottom: 0; width: min(66vw, (100svh - 17.6rem) * 1.36, 62rem); min-width: 41rem; aspect-ratio: 100 / 72; container-type: inline-size; }
 .scene > * { position: absolute; }
 .lines { inset: 0; width: 100%; height: 100%; overflow: visible; }
 .lines path { fill: none; stroke: var(--ink); stroke-width: 0.45; }
@@ -17,7 +17,7 @@ h1 span { display: block; }
 .flyer img { position: absolute; }
 .long { width: 42cqw; max-width: none; right: 0; top: -5.6cqw; }
 .ball { width: 15cqw; max-width: none; left: -14cqw; top: -5cqw; transform: scaleX(-1); visibility: hidden; }
-.net { left: -60%; width: 180%; bottom: 0; height: 12cqw; }
+.net { left: -110%; width: 230%; bottom: 0; height: 12cqw; }
 .net path { fill: none; stroke: var(--ink); stroke-width: 1.6; }
 .panel { position: relative; background: var(--dark); color: #fff; padding: 1.7rem var(--edge) 2rem; min-height: 13.5rem; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.2rem clamp(2rem, 6vw, 6rem); }
 .panel .sub { max-width: 40ch; line-height: 1.45; }
@@ -27,8 +27,8 @@ h1 span { display: block; }
 @media (max-width: 760px) {
   .top { background: repeating-conic-gradient(from 0deg at 60% -10%, #fff 0 9deg, var(--red) 9deg 18deg); }
   .hero { height: 31rem; min-height: 0; }
-  h1 { font-size: 17.6vw; }
-  .scene { width: 112vw; right: -4vw; }
+  h1 { font-size: 16.6vw; white-space: nowrap; }
+  .scene { min-width: 0; width: 112vw; right: -4vw; }
   .panel { grid-template-columns: minmax(0, 1fr); }
   .out { min-height: 5.8em; }
 }

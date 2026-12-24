@@ -24,12 +24,13 @@ h1 { color: var(--ink); clip-path: inset(0 50% 0 0); }
 .rest { background: #fff; }
 .steps section:nth-child(2) { border-color: var(--pink); }
 @media (max-width: 760px) {
-  .hero { height: 34.5rem; min-height: 0; }
-  h1, .echo { font-size: 30vw; white-space: normal; line-height: 0.78; padding-top: 0.05em; }
+  .brand { white-space: normal; width: 43vw; font-size: 1rem; line-height: 1.2; }
+  .hero { height: 35rem; min-height: 0; }
+  h1, .echo { font-size: 25.5vw; white-space: normal; line-height: 0.88; padding-top: 0; top: -0.7rem; }
   h1 span, .echo span { display: block; }
-  .set { height: 13.5rem; bottom: 9.3rem; }
-  .wave { bottom: 11.6rem; height: 3.4rem; }
-  .side { width: 42%; bottom: auto; top: 26rem; }
+  .set { height: 12.5rem; top: 14.3rem; }
+  .wave { bottom: auto; top: 24.2rem; height: 3.4rem; transform: translateY(-50%); }
+  .side { width: 42%; bottom: auto; top: 27.4rem; }
   .words { font-size: 1.125rem; line-height: 1.3; }
   .panel { grid-template-columns: minmax(0, 1fr); }
   .pick { grid-template-columns: 1fr 1fr; }
