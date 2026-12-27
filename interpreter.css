@@ -1,0 +1,57 @@
+@font-face { font-family: "Jost"; src: url("fonts/jost.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Literata"; src: url("fonts/literata.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+:root { --sans: "Jost"; --serif: "Literata"; --display: 800 1em/1 "Jost", sans-serif; --pink: #ffb3cb; --blue: #1f33c9; --ink: #0d1242; --dark: #0d1242; --accent: #ffb3cb; --on-accent: #0d1242; --rule: #1f33c9; }
+.top { background: linear-gradient(90deg, var(--pink) 50%, var(--blue) 50%); }
+.bar a { color: #fff; }
+.hero { position: relative; height: calc(100svh - 3.9rem - 14rem); min-height: 30rem; overflow: hidden; }
+h1, .echo { position: absolute; z-index: 1; inset: 0; margin: 0; font: var(--display); font-size: min(14.6vw, 33svh); line-height: 0.86; letter-spacing: -0.045em; text-align: center; padding-top: 0.02em; white-space: nowrap; }
+h1 { color: var(--ink); clip-path: inset(0 50% 0 0); }
+.echo { color: #fff; clip-path: inset(0 0 0 50%); }
+.set { position: absolute; z-index: 3; left: 50%; bottom: 1.2rem; height: 63%; width: auto; transform: translateX(-50%); }
+.wave { position: absolute; z-index: 2; left: 0; bottom: calc(1.2rem + 21%); width: 100%; height: 5.5rem; transform: translateY(50%); }
+.wave path { fill: none; stroke-width: 5; stroke-linejoin: round; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.wave .in { stroke: var(--ink); } .wave .outw { stroke: #fff; }
+.own .wave .outw { stroke: var(--pink); }
+.side { position: absolute; z-index: 3; width: 27%; bottom: calc(1.2rem + 38%); line-height: 1.3; }
+.said { left: var(--edge); } .heard { right: var(--edge); color: #fff; }
+.side b { display: block; font-size: var(--text-sm); font-weight: 600; }
+.words { font: 500 clamp(1.15rem, 2vw, 1.75rem)/1.25 "Jost", sans-serif; display: block; margin-top: 0.3rem; min-height: 3.75em; }
+.panel { background: var(--dark); color: #fff; padding: 1.7rem var(--edge) 2rem; min-height: 14rem; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.2rem clamp(2rem, 6vw, 6rem); }
+.panel .sub { max-width: 42ch; line-height: 1.45; }
+.pick { grid-template-columns: repeat(4, auto); }
+.pick label + label { border-left: 1px solid #fff; }
+.out { margin-top: 0.9rem; min-height: 2.9em; max-width: 66ch; }
+.rest { background: #fff; }
+.steps section:nth-child(2) { border-color: var(--pink); }
+@media (max-width: 760px) {
+  .brand { white-space: normal; width: 43vw; font-size: 1rem; line-height: 1.2; }
+  .hero { height: 35rem; min-height: 0; }
+  h1, .echo { font-size: 25.5vw; white-space: normal; line-height: 0.88; padding-top: 0; top: -0.7rem; }
+  h1 span, .echo span { display: block; }
+  .set { height: 12.5rem; top: 14.3rem; }
+  .wave { bottom: auto; top: 24.2rem; height: 3.4rem; transform: translateY(-50%); }
+  .side { width: 42%; bottom: auto; top: 27.4rem; }
+  .words { font-size: 1.125rem; line-height: 1.3; }
+  .panel { grid-template-columns: minmax(0, 1fr); }
+  .pick { grid-template-columns: 1fr 1fr; }
+  .pick label + label { border-left: 0; }
+  .pick label:nth-child(even) { border-left: 1px solid #fff; }
+  .pick label:nth-child(n + 3) { border-top: 1px solid #fff; }
+  .out { min-height: 7.2em; }
+}
+
+/* the full page */
+:root { --paper: #fff; --tint: #ffe4ee; --loud: #1f33c9; --on-loud: #fff; --dot: #6373e6; --hot: #ffb3cb; }
+.bar { background: linear-gradient(90deg, var(--pink) 50%, var(--blue) 50%); } .bar .switch { color: #fff; }
+.sec.bold { --accent: #ffb3cb; }
+.gauge .mix { position: absolute; inset: 0 0 2.6rem; background: linear-gradient(90deg, var(--blue), var(--blue)); overflow: hidden; }
+.gauge .mix i { position: absolute; inset: 0 auto 0 0; width: calc(50% - var(--t, 0) * 5.4%); background: var(--pink); transition: width 700ms var(--ease); }
+.gauge .l { left: 0; bottom: 0; } .gauge .r { right: 0; bottom: 0; }
+.gauge .c { left: 0; right: 0; bottom: 0; text-align: center; display: none; }
+.gauge:not([data-kind="weigh"]) :is(.l, .r) { display: none; }
+.gauge[data-kind="line"] .line, .gauge[data-kind="rest"] .rest { display: block; padding: 0; background: none; }
+.gauge[data-kind="line"] .mix { background: var(--ink); } .gauge[data-kind="line"] .mix i, .gauge[data-kind="rest"] .mix i { width: 0; }
+.gauge[data-kind="rest"] .mix { background: none; border: 3px dashed var(--ink); }
+.seven li { border-top: 5px solid var(--pink); padding-top: 0.9rem; }
+.card .pic { height: 11rem; }
+@media (max-width: 900px) { .bar { background: var(--pink); } .bar .switch { color: var(--ink); } .bar .switch a { color: inherit; } }
